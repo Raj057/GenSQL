@@ -1,0 +1,53 @@
+﻿# ---- OS / Editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# ---- Python (backend)
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+*.egg-info/
+.mypy_cache/
+.pytest_cache/
+.coverage
+*.log
+
+# ---- Project data / artifacts
+.data/
+uploads/
+*.duckdb
+*.faiss
+*.meta.json
+*.parquet
+*.db
+
+# ---- Node / Frontend
+node_modules/
+dist/
+build/
+.cache/
+.npm/
+.yarn/
+.pnpm-store/
+*.lock
+coverage/
+*.tsbuildinfo
+
+# Frameworks
+.next/
+.vite/
+.turbo/
+.vercel/
+.svelte-kit/
+.storybook/
+
+# Env files for frontend
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
